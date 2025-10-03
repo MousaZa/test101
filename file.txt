@@ -1,2 +1,2 @@
-milk
-bread
+milk 10$
+bread 2$
